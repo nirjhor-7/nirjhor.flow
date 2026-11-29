@@ -1,17 +1,25 @@
-# Quartz v4
+# n\rjhor (`nirjhor.flow`)
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+> Personal digital garden & shrine of thoughts — written in Obsidian and published with [Quartz v4](https://quartz.jzhao.xyz/).
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+**Live Site:** [https://nirjhor-7.github.io/nirjhor.flow/](https://nirjhor-7.github.io/nirjhor.flow/)  
+**RSS Feed:** [https://nirjhor-7.github.io/nirjhor.flow/index.xml](https://nirjhor-7.github.io/nirjhor.flow/index.xml)
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+## Overview
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+- **Authoring:** Notes live in `content/` as an Obsidian vault with `obsidian-git` configured for automatic and manual syncing.
+- **Static Site:** Built with Quartz v4 (`quartz.config.ts`, `quartz.layout.ts`), featuring hard line-breaks preservation, RSS feed generation, and custom Open Graph branding (`n\rjhor`).
+- **Deployment:** Automatically built and deployed to GitHub Pages via GitHub Actions on every push to `v4`.
 
-## Sponsors
+## Local Usage
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+```bash
+# Preview locally at http://localhost:8080
+./sync.sh --preview
+
+# Build static site into public/
+./sync.sh --build
+
+# Sync notes & push to GitHub (v4 + main)
+git sync "your commit message"
+```
