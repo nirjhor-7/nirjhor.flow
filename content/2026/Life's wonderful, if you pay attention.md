@@ -33,4 +33,13 @@ Listen to your favorite song.
 Call your mom.
 Make people smile.
 
-Be less mecha
+Be less mechanical and more lively.
+Do what you love, interests you in the most undisciplined, in your own unique way.
+Be weird.
+Live!
+Live for yourself.
+
+Best wishes.
+nirjhor
+4.12.26
+friday 
