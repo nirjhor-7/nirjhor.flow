@@ -1,5 +1,5 @@
 ---
-title: Hello World!
+title: Life's wonderful, if you pay attention
 date: 2026-12-04
 tags:
   - writings
