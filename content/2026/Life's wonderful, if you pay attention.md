@@ -3,7 +3,7 @@ title: Hello World!
 date: 2026-12-04
 tags:
   - writings
-draft: true
+draft: false
 ---
 It's been a long day, honestly a long week. 
 Soul sucking schedule and preserving sanity is tiresome.
@@ -16,4 +16,21 @@ However, Life's really wonderful, if you take time to slow down.
 Breathe consciously, look at the stars, feel the sunshine melting in your skin.
 Swimming by your fingertips. 
 It's super amazing to be present to feel those feelings.
-Went to dinner and randomly threw a folded ball shaped napkin to the basket some dista
+Went to dinner to a restaurant and randomly threw a folded ball shaped napkin to the basket while waiting for the dinner to be served; and it landed;  and it made a kid smile who works there. and it made me smile too. That's some nice lively interaction. Making people smile.
+And while walking off to dorm after dinner, sudden meet up with old folks with whom I shared section before. It turned into a fun gathering, little life update to walking around the campus, laugh around. Reconnecting.
+It was great.
+Great amidst subtle winter air.
+I planned to do a movie marathon.
+Let's see how many can I finish.
+
+Pay attention to your life.
+You will notice interesting things you haven't before.
+Look up at the sky in night, count some stars. 
+I don't even know their names lol. Hahaha. 
+Walk around.
+Feel the sunshine sink in your skin.
+Listen to your favorite song.
+Call your mom.
+Make people smile.
+
+Be less mecha
