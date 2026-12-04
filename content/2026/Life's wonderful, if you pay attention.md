@@ -44,4 +44,5 @@ nirjhor
 4.12.26
 friday 
 
-P.S spotify wrapped dropped, will brag about it in some later days, and I am absolutely enjoying listening to "How to save a life" the debu
+P.S spotify wrapped dropped, will brag about it in some later days, and I am absolutely enjoying listening to "How to save a life" by 'The Fray' after a long long time along with Mr. Brightside by the Killers!
+
