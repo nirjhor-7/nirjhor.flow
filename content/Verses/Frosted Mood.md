@@ -1,5 +1,5 @@
 ---
-title: Well, Iris
+title: Frosted Mood
 date: 2026-12-16
 draft: false
 tags:
@@ -22,5 +22,5 @@ for a moment with you.
 Darling, my glittering, feathered dove,  
 fly safely.
 
-nirjhor
-16.12.2026
+*nirjhor*
+*16.12.2026*
