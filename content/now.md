@@ -4,7 +4,7 @@ title: Now
 
 ### What I'm doing now.
 
-*building* [Later, Gators](https://www.latergators.live/)
+latest [Later, Gators](https://www.latergators.live/)
 <br>*figuring out life.*
 
 
